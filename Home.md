@@ -1,5 +1,9 @@
 Welcome to the rmsmf wiki!
 
+※この記事は私の運営するブログ記事と同一の内容になっております。
+https://www.wake-mob.jp/2020/07/rmsmf.html
+
+
 # rmsmf:Replace Multiple Strings in Multiple Files
 
 rmsmf は複数のテキストファイルに含まれる、複数の文字列を一括で置換できるコマンドツールです。
