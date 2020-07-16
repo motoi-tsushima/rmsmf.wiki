@@ -149,8 +149,8 @@ BOM(Byte Order Mark) の有無を **'/b'** オプションで指定する事が�
 
 [GitHub_rmsmf](https://github.com/motoi-tsushima/rmsmf)
 
-[GitHub_rmsmf_exe_Download](https://github.com/motoi-tsushima/rmsmf/releases/tag/0.9.0)
-(rmsmf-0.9.0-AnyCPU.zip)
+[GitHub_rmsmf_exe_Download](https://github.com/motoi-tsushima/rmsmf/releases/tag/0.9.2)
+(rmsmf-0.9.2-AnyCPU.zip)
 
 ZIPファイルを解凍して、exe を PATH の通ったフォルダーに配置すれば使えます。
 
