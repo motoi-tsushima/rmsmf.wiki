@@ -3,7 +3,6 @@ Welcome to the rmsmf wiki!
 ※この記事は私の運営するブログ記事と同一の内容になっております。
 https://www.wake-mob.jp/2020/07/rmsmf.html
 
-
 # rmsmf:Replace Multiple Strings in Multiple Files
 
 rmsmf は複数のテキストファイルに含まれる、複数の文字列を一括で置換できるコマンドツールです。
@@ -32,6 +31,7 @@ rmsmf は複数のテキストファイルに含まれる、複数の文字列�
 # 機能概要
 
 実行環境    Windows 10 .NET Framework 4.0 以上
+開発環境    Visual Studio 2017
 
 コマンドプロンプトで使用するCLIツール。
 
@@ -62,6 +62,22 @@ rmsmf は複数のテキストファイルに含まれる、複数の文字列�
 ワイルドカードは使用可能です。
 サブフォルダーも検索対象とします。
 
+# ファイル一覧ファイルの指定も可能
+
+**' .\src\*.c '** のような対象ファイルの検索の他に、**'/f:<filename>' ** オプションで、予め検索対象ファイルの一覧が記載されたテキストファイルを読み込んで、置換処理を実行する事もできます。
+
+例:
+
+    stcList.txt
+
+    .\src\beginData.c
+    .\src\readData.c
+    .\src\writeData.c
+    .\src\endData.c
+
+    rmsmf /r:T2R.csv /f:srcList.txt
+
+
 # 複数の文字コードへの対応
 
 読み込み対象ファイルとCSVファイルの文字コードは **'/c'** オプションで、置換後ファイルの文字コードは **'/w'** オプションで指定できます。
@@ -81,6 +97,15 @@ rmsmf は複数のテキストファイルに含まれる、複数の文字列�
     utf-32 Big En    utf-32be    12001
 
 **Encoding.GetEncoding(encodingName_or_codePage);** で対応可能な文字コードは使用可能なはずですが、他はテストしておりません。
+
+## CSVファイルとファイル一覧ファイルの文字コード指定
+
+CSVファイルとファイル一覧ファイルの文字コードも個別に指定できます。
+
+**'/rc:<CSVファイルのエンコード名>'**
+
+**'/fc:<ファイル一覧ファイルのエンコード名>'**
+
 
 # BOM(Byte Order Mark) の有無指定が可能です
 
